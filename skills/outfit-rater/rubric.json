@@ -1,0 +1,91 @@
+{
+  "about": "How /outfit-rater scores an outfit from a mirror selfie. Six parts, each 1 to 10 (halves are fine), weighted into one score out of 10. It rates the clothes and how they're worn, never the body.",
+  "criteria": [
+    {
+      "id": "fit",
+      "name": "Fit",
+      "weight": 0.25,
+      "looks_at": "How each piece fits: shoulder seams on the shoulder, sleeves ending at the wrist bone, trousers and jeans breaking on the shoe, no pulling across buttons, no fabric pooling or gaping, the rise and the waist where they're meant to sit.",
+      "anchors": {
+        "10": "every piece looks tailored to them",
+        "8": "fits well, one small thing (a sleeve a touch long)",
+        "6": "one piece clearly too big, too small or the wrong length",
+        "4": "two or more pieces fit badly",
+        "2": "almost nothing fits"
+      }
+    },
+    {
+      "id": "proportion",
+      "name": "Proportion",
+      "weight": 0.15,
+      "looks_at": "The balance of volume and length: loose with fitted, where the waist reads, the length of the top against the bottom, hem lengths, how the shoes finish the leg line.",
+      "anchors": {
+        "10": "the shape is deliberate and balanced, the eye moves easily",
+        "8": "balanced, one length could be better",
+        "6": "a bit swamped or chopped (two loose pieces, or a top that cuts the body at an awkward point)",
+        "4": "the shape fights itself (volume everywhere, lengths that cut the line twice)",
+        "2": "no shape at all"
+      }
+    },
+    {
+      "id": "colour",
+      "name": "Colour",
+      "weight": 0.2,
+      "looks_at": "How the colours work together (neutrals, one colour, tonal, opposites), how many there are, whether patterns compete, and how the colour near the face works with their colouring.",
+      "anchors": {
+        "10": "a clear colour story that suits them",
+        "8": "works, one colour is a little off",
+        "6": "nothing wrong, nothing chosen (everything a little random)",
+        "4": "two colours or two patterns fight",
+        "2": "too many colours and patterns at once"
+      }
+    },
+    {
+      "id": "occasion",
+      "name": "Occasion",
+      "weight": 0.2,
+      "looks_at": "How right it is for where they're going: the dress code, the time of day, the weather, how much they'll walk.",
+      "anchors": {
+        "10": "exactly right for it",
+        "8": "right, could be a notch dressier or more relaxed",
+        "6": "a bit off (too casual, too much, or wrong for the weather)",
+        "4": "clearly wrong for it",
+        "2": "would get them turned away or freezing"
+      }
+    },
+    {
+      "id": "cohesion",
+      "name": "Cohesion",
+      "weight": 0.1,
+      "looks_at": "Whether it reads as one idea: the pieces share a mood and a level of dressiness, and the shoes, bag and layers agree with each other.",
+      "anchors": {
+        "10": "one clear idea from head to toe",
+        "8": "one idea, one piece slightly off it",
+        "6": "two ideas (a dressy top with gym shoes)",
+        "4": "several pieces from different outfits",
+        "2": "no idea at all"
+      }
+    },
+    {
+      "id": "finish",
+      "name": "Finish",
+      "weight": 0.1,
+      "looks_at": "The details: creases, lint and pilling, scuffed or dirty shoes, tags or straps showing, how it's tucked, cuffed and buttoned, a belt, jewellery, a bag.",
+      "anchors": {
+        "10": "nothing to fix, and a detail that makes it",
+        "8": "clean, nothing added",
+        "6": "one thing undone (creased, scuffed, half tucked by accident)",
+        "4": "several things undone",
+        "2": "looks slept in"
+      }
+    }
+  ],
+  "rules": [
+    "Rate what you can see. Anything out of the frame, too dark or hidden goes in cant_tell, and its part is judged on the rest.",
+    "A piece that's wrong for the occasion holds the whole score down: the total can't be more than 3 above the occasion score (or the fit score).",
+    "Every change says exactly what to do, with the piece: 'Swap the grey hoodie for the black fine-knit top', not 'dress it up'. From their own closet when it's set up.",
+    "Each change says which parts it fixes and what they'd score after it, honestly. Don't promise a 10.",
+    "Talk about the clothes, never the body: no words about weight, size, shape or looking slimmer or taller. A piece can be too big or too small. A body can't be wrong.",
+    "Under 9 there's always at least one change. Start with what works (keep)."
+  ]
+}

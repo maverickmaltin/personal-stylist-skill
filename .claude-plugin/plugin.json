@@ -1,0 +1,10 @@
+{
+  "name": "personal-stylist",
+  "description": "Five free Claude skills that turn Claude into your personal stylist: outfits built from only what's already in your closet, a picture of you wearing any outfit, the one piece to buy that goes with everything, a suitcase packed for any trip and its real weather, and the outfit rater that scores your mirror selfie out of 10 and tells you exactly what to change. Your photos stay in your chat and nothing gets spent until you say yes.",
+  "version": "1.0.0",
+  "author": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "homepage": "https://github.com/maverickmaltin/personal-stylist-skill",
+  "repository": "https://github.com/maverickmaltin/personal-stylist-skill",
+  "license": "MIT",
+  "keywords": ["personal stylist", "stylist", "outfits", "closet", "wardrobe", "virtual try-on", "capsule wardrobe", "packing list", "outfit rater", "fashion"]
+}

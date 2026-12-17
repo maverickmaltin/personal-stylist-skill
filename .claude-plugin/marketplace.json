@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "personal-stylist-skill",
+  "description": "The Personal Stylist skill: five free Claude skills that build outfits from your own closet and show you wearing them",
+  "owner": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "plugins": [
+    {
+      "name": "personal-stylist",
+      "description": "Five Claude skills for your wardrobe: outfits from your own closet, a picture of you wearing them, the one piece to buy, a suitcase packed for any trip, and an outfit rater for your mirror selfie.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/maverickmaltin/personal-stylist-skill"
+    }
+  ]
+}
